@@ -41,40 +41,45 @@ html[lang=zh] h1,html[lang=zh] h2{font-family:var(--sans);font-weight:750;letter
 .research-showcase{scroll-margin-top:95px}.research-library-toolbar{display:flex;flex-direction:column;gap:13px;margin:0 0 20px}.research-filters{display:flex;gap:7px;flex-wrap:wrap}.research-filters button{border:1px solid #cbd8e3;background:white;color:var(--navy);padding:10px 14px;border-radius:3px;font-size:14px;font-weight:600;transition:background .2s,color .2s}.research-filters button.active,.research-filters button:hover{background:var(--navy);border-color:var(--navy);color:white}.research-library-toolbar>span{font-size:14px;color:var(--muted)}.research-library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;align-items:start}.research-concept{--topic-color:#527d91;border:1px solid var(--line);border-top:3px solid var(--topic-color);background:white;padding:24px 26px;min-width:0;display:flex;flex-direction:column;gap:13px;box-shadow:0 3px 15px #10294108}.research-concept[data-group=health]{--topic-color:#477a75}.research-concept[data-group=quant]{--topic-color:#527490}.research-concept[data-group=society]{--topic-color:#ad754a}.research-concept[data-group=humanities]{--topic-color:#8b6578}.research-concept[data-group=tech]{--topic-color:#576f49}.concept-field{margin:0;color:var(--topic-color);font-size:13px;font-weight:700}.research-concept h3{font-family:var(--serif);font-weight:400;font-size:clamp(25px,2.3vw,32px);color:var(--navy);line-height:1.14;letter-spacing:-.4px;min-height:72px}.research-concept .concept-question{color:var(--muted);font-size:15px;line-height:1.65;margin:0;min-height:52px}.concept-details{margin-top:3px;border-top:1px solid var(--line)}.concept-details summary{padding-top:13px;font-weight:700;font-size:14px;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}.concept-details summary::-webkit-details-marker{display:none}.concept-details summary::after{content:'+';font-size:20px;line-height:1;color:var(--topic-color)}.concept-details[open] summary::after{content:'−'}.concept-detail-body{display:flex;flex-direction:column;gap:7px;padding:15px 0 3px}.concept-detail-body strong{font-size:14px;color:var(--navy)}.concept-detail-body p{margin:0 0 8px;color:var(--muted);font-size:15px;line-height:1.6}.concept-detail-body a{align-self:flex-start;white-space:normal}.research-filters button:focus-visible,.concept-details summary:focus-visible{outline:3px solid #b3784b;outline-offset:2px}
 @media(max-width:700px){.research-library{grid-template-columns:1fr}.research-concept{padding:20px}.research-concept h3,.research-concept .concept-question{min-height:unset}.research-filters button{font-size:13px;padding:9px 11px}}
 
-/* Admissions results showcase */
-.rates-section{background:#f3f6f8;padding:65px 0;scroll-margin-top:95px}
-.results-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:20px}
-.results-heading h2{font:400 clamp(32px,4vw,48px)/1.15 var(--serif);color:var(--navy);letter-spacing:-.65px;margin-bottom:10px}
-.results-heading p{margin:0;line-height:1.6;color:var(--muted);max-width:720px}
+/* Admissions editorial wall */
+.rates-section{background:#f8f7f4;padding:72px 0;scroll-margin-top:95px}
+.results-heading{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:26px}
+.results-heading h2{font:400 clamp(35px,4.2vw,52px)/1.12 var(--serif);color:var(--navy);letter-spacing:-.8px}
 .results-cta{background:var(--orange);border-color:var(--orange);flex-shrink:0}
 .results-cta:hover{background:#934429;border-color:#934429}
-.results-disclosure{font-size:14px;color:#526273;padding:12px 16px;background:#e9eff4;border-left:3px solid #9a7454;line-height:1.6}
-.results-disclosure strong{color:var(--navy);margin-right:7px}
-.results-toolbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #cedae4;margin:26px 0 22px;gap:16px}
-.results-tabs{display:flex;gap:24px}
-.results-tabs button{font:600 16px Arial,sans-serif;padding:12px 2px 16px;color:#5e7184;background:none;border:0;border-bottom:3px solid transparent}
+.results-toolbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d8d4cd;margin:0 0 25px;gap:20px}
+.results-tabs{display:flex;gap:30px}
+.results-tabs button{font:600 16px Arial,sans-serif;padding:12px 4px 16px;color:#5c6570;background:none;border:0;border-bottom:3px solid transparent}
 .results-tabs button[aria-pressed="true"]{color:var(--navy);border-color:var(--orange)}
-.results-year{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);white-space:nowrap;margin-bottom:8px}
-.results-year select{max-width:160px;padding:9px 12px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:3px}
-.results-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
-.result-card{background:#fff;border:1px solid #d3dee7;padding:23px;display:flex;flex-direction:column;min-height:230px;transition:box-shadow .2s,border-color .2s}
-.result-card:hover{border-color:#9aaec0;box-shadow:0 5px 16px #10294210}
-.result-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:22px}
-.result-class{color:var(--orange);font-size:14px;font-weight:700}
-.result-example{font-size:12px;color:#647789}
-.result-person{display:flex;gap:11px;align-items:center;margin-bottom:20px}
-.result-avatar{display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:#264b6d;background:#eaf0f5;border:1px solid #d7e1ea;border-radius:50%;height:44px;width:44px;flex-shrink:0}
-.result-person strong,.result-person small{display:block}
-.result-person strong{font-size:15px;color:var(--navy)}
-.result-person small{font-size:12px;color:var(--muted)}
-.result-admission{border-top:1px solid #e4ebf0;padding-top:17px;margin-top:auto}
-.result-admission>span{font-size:13px;color:#5e7184;font-weight:600}
-.result-admission h3{font:400 25px/1.18 var(--serif);color:var(--navy);margin:5px 0 9px}
-.result-en{font-size:14px;color:var(--muted);margin-bottom:4px}
-.result-admission p{font-size:13px;color:var(--muted);margin:0}
-.results-conversion{margin-top:24px;background:var(--navy);padding:28px 30px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:white}
-.results-conversion h3{font:400 clamp(23px,2.6vw,31px)/1.2 var(--serif);margin:0 0 8px}
-.results-conversion p{color:#dbe6f2;line-height:1.55;margin:0;max-width:660px}
-.results-conversion a{flex-shrink:0}
-@media(max-width:900px){.rates-section{padding:48px 0}.results-heading,.results-conversion{align-items:flex-start;flex-direction:column;gap:16px}.results-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:580px){.results-toolbar{align-items:flex-start;flex-direction:column;gap:10px}.results-tabs{gap:17px}.results-tabs button{font-size:14px;padding:12px 0 9px}.results-grid{grid-template-columns:1fr;gap:12px}.result-card{min-height:0;padding:19px}.result-card-top{margin-bottom:15px}.results-conversion{padding:23px 19px}.results-heading>.button{width:100%}.results-year{white-space:normal}}
+.results-year{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);white-space:nowrap;padding-bottom:9px}
+.results-year select{max-width:180px;padding:9px 13px;border:1px solid #d8d4cd;background:#fff;color:var(--navy);border-radius:2px}
+.results-editorial{display:grid;grid-template-columns:minmax(0, .91fr) minmax(0,1.09fr);gap:38px;align-items:stretch}
+.results-campus{display:flex;flex-direction:column;min-width:0;margin:0;background:#102e52;color:#fff;align-self:start}
+.results-campus-image{display:block;width:100%;height:auto;aspect-ratio:1.32;object-fit:cover;object-position:center}
+.results-campus figcaption{padding:25px 28px 23px;border-top:4px solid #c39467}
+.results-campus-location{display:block;font-size:14px;color:#d9e4ee;line-height:1.5;margin-bottom:10px}
+.results-campus h3{font:400 clamp(28px,3.3vw,48px)/1.15 var(--serif);letter-spacing:-.5px;color:white;margin:0 0 17px}
+.results-photo-credit{font-size:12px;color:#b7c8d8;margin:0;line-height:1.45}
+.results-photo-credit a{text-decoration:underline;text-underline-offset:2px}
+.results-records{min-width:0;display:flex;flex-direction:column}
+.results-records-heading{padding-bottom:15px;border-bottom:2px solid var(--navy)}
+.results-records-heading h3{font:400 27px/1.2 var(--serif);color:var(--navy);margin:0 0 8px}
+.results-disclosure{font-size:14px;line-height:1.55;color:#5d6770;margin:0}
+.results-table-heading,.result-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px, .34fr);gap:18px;align-items:center}
+.results-table-heading{font-size:13px;color:#5e6770;font-weight:700;padding:10px 0;border-bottom:1px solid #d8d4cd}
+.results-table-heading>span:not(:first-child){text-align:right}
+.result-entry{border-bottom:1px solid #d8d4cd;padding:16px 0}
+.result-school h4{font:400 clamp(19px,1.85vw,25px)/1.2 var(--serif);color:var(--navy);margin:0 0 5px;overflow-wrap:anywhere}
+.result-school p{font-size:13px;color:#5d6770;line-height:1.35;margin:0}
+.result-initials{font-size:15px;color:#344a5c;font-weight:600;white-space:nowrap;text-align:right}
+.result-location{font-size:14px;line-height:1.4;color:#526779;text-align:right;overflow-wrap:anywhere}
+.results-list{display:flex;flex-direction:column}
+.results-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.results-conversion{margin-top:34px;padding:26px 0 0;border-top:1px solid #d8d4cd;display:flex;align-items:center;justify-content:space-between;gap:24px;color:var(--navy)}
+.results-conversion h3{font:400 clamp(23px,2.6vw,31px)/1.2 var(--serif);margin:0 0 5px}
+.results-conversion p{color:var(--muted);line-height:1.55;margin:0;max-width:660px}
+.results-conversion a{flex-shrink:0;background:var(--navy);color:white;border-color:var(--navy)}
+.results-conversion a:hover{background:#25466a;border-color:#25466a}
+@media(max-width:900px){.rates-section{padding:50px 0}.results-editorial{gap:25px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.results-campus figcaption{padding:20px}.result-entry,.results-table-heading{grid-template-columns:minmax(0,1fr) minmax(85px,.33fr);gap:9px}.result-school h4{font-size:19px}.result-class{font-size:21px}.result-initials{font-size:14px}}
+@media(max-width:700px){.results-heading,.results-conversion{align-items:flex-start;flex-direction:column;gap:16px}.results-editorial{grid-template-columns:1fr;gap:26px}.results-campus-image{aspect-ratio:1.9}.results-campus h3{font-size:30px;margin-bottom:12px}.results-campus figcaption{padding:18px 22px}.results-toolbar{flex-wrap:wrap;gap:5px}.results-tabs{gap:20px}.results-tabs button{font-size:15px}.result-entry{padding:13px 0}.result-school h4{font-size:21px}.results-conversion{margin-top:26px}}
+@media(max-width:390px){.results-tabs{gap:14px}.results-tabs button{font-size:14px}.results-year{white-space:normal}.result-entry,.results-table-heading{grid-template-columns:minmax(0,1fr) minmax(70px,.32fr);gap:7px}.result-class{font-size:19px}.result-school h4{font-size:19px}.results-campus figcaption{padding:15px}.results-heading>.button{width:100%}}
