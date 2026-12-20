@@ -83,7 +83,7 @@
     const campus = spotlights[kind];
     mount.innerHTML = `<div class="wrap results-wrap">
       <div class="results-heading">
-        <h2>${tr('Admissions results','升学录取成果')}</h2>
+        <h2>${tr('Admissions showcase','升学规划展示')}</h2>
         <a class="button results-cta" href="${consultation()}">${tr('Book an admissions consultation','预约升学咨询')}</a>
       </div>
       <div class="results-toolbar">
@@ -104,8 +104,7 @@
         </figure>
         <div class="results-records">
           <div class="results-records-heading">
-            <h3>${tr('Student placements','学生录取去向')}</h3>
-            <p class="placement-context"><span>${tr('Illustrative entries · Not actual admissions','示例录取记录 · 非实际录取')}</span></p>
+            <h3>${tr('Example student placements','学生录取示例')}</h3>
           </div>
           <div class="results-table-heading" aria-hidden="true"><span>${tr('Admitted to','录取院校')}</span><span>${tr('Student','学生')}</span><span>${tr('Class of','毕业届别')}</span></div>
           <div class="results-list" aria-live="polite">${selected.map(([name, cn, location, initials, classYear]) => `
