@@ -1,5 +1,11 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Edmore Academy provides academic tutoring, test preparation and admissions counseling in Southern California."><title>Edmore Academy | Academic Excellence &amp; College Advising</title><link rel="icon" href="assets/crest.png"><link rel="stylesheet" href="styles.css?v=edmore-schools-20261219"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Edmore Academy provides academic tutoring, test preparation and admissions counseling in Southern California."><title>Edmore Academy | Academic Excellence &amp; College Advising</title><link rel="icon" href="assets/crest.png"><link rel="stylesheet" href="styles.css?v=edmore-schools-20261219"><style>
+.placement-context{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:5px 0 0;color:#536679;font-size:14px;line-height:1.5}.placement-context a{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.results-table-heading,.result-entry{grid-template-columns:minmax(0,1fr) 55px 75px;gap:14px}.preview-student{text-align:right;white-space:nowrap;font-size:15px;font-weight:600;color:#263f58}.preview-year{text-align:right;white-space:nowrap;font-size:20px;font-weight:500;font-variant-numeric:tabular-nums;color:#a64c30}
+@media(max-width:900px){.results-table-heading,.result-entry{grid-template-columns:minmax(0,1fr) 46px 58px;gap:9px}.preview-year{font-size:18px}.preview-student{font-size:14px}}
+@media(max-width:700px){.results-table-heading,.result-entry{grid-template-columns:minmax(0,1fr) 46px 62px;gap:10px}.result-school h4{font-size:20px}.results-year{width:100%}}
+@media(max-width:390px){.preview-year{font-size:16px}.results-table-heading,.result-entry{grid-template-columns:minmax(0,1fr) 43px 50px;gap:6px}.result-school h4{font-size:18px}}
+</style></head>
 <body>
 <div class="utility"><div class="wrap utility-inner"><span data-zh="立足南加州 · 服务全球学生">Based in Southern California • Serving students worldwide</span><div><a href="tel:+16265038082">+1 (626) 503-8082</a><span class="pipe"></span><button id="language" type="button">中文</button></div></div></div>
 <header class="main-header"><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/crest.png" alt=""><span><strong>EDMORE</strong><small>ACADEMY</small></span></a><button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">☰</button><nav id="nav"><a href="index.html" data-zh="首页" class="active">Home</a><a href="courses.html" data-zh="课程与辅导">Programs</a><a href="admissions.html" data-zh="升学规划">Admissions</a><a href="clubs.html" data-zh="社团与科研">Clubs &amp; Research</a><a href="universities.html" data-zh="大学探索">University Explorer</a><a href="about.html" data-zh="关于我们">About</a><a href="gallery.html" data-zh="精彩瞬间">Gallery</a></nav><a class="button header-cta" href="contact.html" data-zh="预约咨询">Book a Consultation</a></div></header>
@@ -20,4 +26,104 @@
 <section class="section university-wrap wrap" id="universities"><div class="section-head"><div><p class="eyebrow dark" data-zh="大学探索工具">UNIVERSITY EXPLORER</p><h2 data-zh="了解你的大学选择。">Know your options.</h2><p class="intro" data-zh="探索 Edmore 现有大学资料中的美国高校。">Explore U.S. colleges in Edmore's existing university reference dataset.</p></div></div><div class="uni-app"><div class="uni-toolbar"><div class="searchbox"><span aria-hidden="true">⌕</span><input id="school-search" placeholder="Search by university or state" aria-label="Search universities" data-ph-zh="搜索大学或州名"></div><select id="region" aria-label="Filter universities"><option value="all" data-zh="所有地区">All regions</option><option value="ca" data-zh="加州">California</option></select><button class="button subtle" id="reset-uni" data-zh="重置">Reset</button></div><div class="uni-scroll"><table><thead><tr><th data-zh="大学">University</th><th data-zh="州">State</th><th data-zh="参考学费">Listed tuition</th><th data-zh="国际生比例">International students</th></tr></thead><tbody id="uni-body"></tbody></table></div><div class="uni-bottom"><span id="uni-count"></span><div><button id="prev" class="pager" data-zh="上一页">Previous</button><button id="next" class="pager" data-zh="下一页">Next</button></div></div></div><p class="source-note" data-zh="数据来自 Edmore 原网站的历史资料，供初步了解；学费、比例及排名未经独立核实，不应作为最新申请决策依据。请以学校官方信息为准。">Source: Edmore's archived website dataset. Figures are unverified historical reference values, not current official admissions or tuition data. Confirm details with each university.</p></section>
 <section class="about" id="about"><div class="wrap about-grid"><div class="portrait"><img src="assets/principle.png" alt="Vivian Zhao, Principal of Edmore Academy"><div><strong>Vivian Zhao</strong><span data-zh="校长 · 资深教育工作者">Principal &amp; Educator</span></div></div><div class="about-copy"><p class="eyebrow dark" data-zh="关于 EDMORE">ABOUT EDMORE</p><h2 data-zh="教育，以学生为本。">Education with a personal commitment.</h2><p data-zh="Edmore Academy 位于南加州，由富有经验的高中教师、大学教授及专业人士组成。我们重视学生的创造力、沟通能力和自信心。">Edmore Academy is a private educational institution in Southern California, bringing together experienced teachers, university educators and professionals who share a passion for learning.</p><p data-zh="校长 Vivian Zhao 拥有超过 20 年教学及教育管理经验，致力于帮助每一位学生发现自身潜能。">Led by principal Vivian Zhao, whose background spans over 20 years in education, we believe that every learner deserves guidance that recognizes their individual potential.</p><a class="text-link" href="about.html" data-zh="了解更多">Learn more about Edmore</a></div></div></section>
 <section class="contact section wrap" id="contact"><div class="contact-text"><p class="eyebrow dark" data-zh="联系我们">GET IN TOUCH</p><h2 data-zh="让我们一起规划下一步。">Let's plan your next step.</h2><p data-zh="告诉我们学生的年级、学科与目标，我们将与您联系讨论合适的方案。">Tell us about your student's needs. We'll help you find the right academic support or admissions guidance.</p><div class="contact-details"><a href="tel:+16265038082">+1 (626) 503-8082</a><a href="mailto:edmore.usoffice@gmail.com">edmore.usoffice@gmail.com</a><div><strong>Anaheim</strong><span>155 North Riverview Drive, Anaheim, CA 92808</span></div><div><strong>Diamond Bar</strong><span>572 N Diamond Bar Blvd, Diamond Bar, CA 91765</span></div></div></div><form id="consult-form"><div class="form-row"><label><span data-zh="姓名">Your name</span><input name="name" required autocomplete="name"></label><label><span data-zh="电子邮箱">Email address</span><input name="email" type="email" required autocomplete="email"></label></div><label><span data-zh="咨询项目">Interested in</span><select name="interest"><option value="Academic tutoring" data-zh="学科辅导">Academic tutoring</option><option value="Test preparation" data-zh="考试准备">Test preparation</option><option value="College admissions" data-zh="大学申请">College admissions</option><option value="Transfer advising" data-zh="转学规划">Transfer advising</option><option value="Other" data-zh="其他">Other</option></select></label><label><span data-zh="留言">How can we help?</span><textarea name="message" rows="4" required></textarea></label><label class="consent"><input type="checkbox" name="consent" required><span data-zh="我同意 Edmore 使用这些信息处理我的咨询。请勿提交银行卡或学生敏感信息。">I agree that Edmore may use this information to respond to my inquiry. Please do not include card or sensitive student information.</span></label><input name="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="button" type="submit" data-zh="提交咨询申请">Submit consultation request</button><p class="form-note" data-zh="我们将保存您的咨询申请，并与您联系。">We’ll save your request. Edmore will contact you about next steps.</p><div id="booking-result" role="status" aria-live="polite"></div></form></section>
-</main><footer><div class="wrap footer-grid"><div><a class="brand footer-brand" href="index.html"><img src="assets/crest.png" alt=""><span><strong>EDMORE</strong><small>ACADEMY</small></span></a><p data-zh="学科辅导 · 考试准备 · 升学规划">Academic tutoring, test preparation &amp; admissions advising.</p></div><div><strong data-zh="探索">Explore</strong><a href="courses.html" data-zh="课程">Programs</a><a href="admissions.html" data-zh="升学规划">Admissions</a><a href="universities.html" data-zh="大学探索">University Explorer</a></div><div><strong data-zh="联系">Connect</strong><a href="about.html" data-zh="关于">About Edmore</a><a href="clubs.html" data-zh="社团与科研">Clubs &amp; Research</a><a href="signup.html" data-zh="报名">Registration</a><a href="gallery.html" data-zh="相册">Gallery</a></div><div class="qr"><img src="assets/wechat_qr.png" alt="Edmore Academy WeChat QR code"><span data-zh="微信咨询">WeChat</span></div></div><div class="wrap footer-bottom">© Edmore Academy <span data-zh="南加州 · 教育与升学咨询">Southern California • Education &amp; Admissions</span></div></footer><script src="universities.js"></script><script src="app.js"></script><script src="analytics.js"></script><script src="assets/d3.min.js"></script><script src="globe.js"></script><script src="admission-rates.js?v=edmore-schools-20261219"></script><script src="chat.js"></script></body></html>
+</main><footer><div class="wrap footer-grid"><div><a class="brand footer-brand" href="index.html"><img src="assets/crest.png" alt=""><span><strong>EDMORE</strong><small>ACADEMY</small></span></a><p data-zh="学科辅导 · 考试准备 · 升学规划">Academic tutoring, test preparation &amp; admissions advising.</p></div><div><strong data-zh="探索">Explore</strong><a href="courses.html" data-zh="课程">Programs</a><a href="admissions.html" data-zh="升学规划">Admissions</a><a href="universities.html" data-zh="大学探索">University Explorer</a></div><div><strong data-zh="联系">Connect</strong><a href="about.html" data-zh="关于">About Edmore</a><a href="clubs.html" data-zh="社团与科研">Clubs &amp; Research</a><a href="signup.html" data-zh="报名">Registration</a><a href="gallery.html" data-zh="相册">Gallery</a></div><div class="qr"><img src="assets/wechat_qr.png" alt="Edmore Academy WeChat QR code"><span data-zh="微信咨询">WeChat</span></div></div><div class="wrap footer-bottom">© Edmore Academy <span data-zh="南加州 · 教育与升学咨询">Southern California • Education &amp; Admissions</span></div></footer><script src="universities.js"></script><script src="app.js"></script><script src="analytics.js"></script><script src="assets/d3.min.js"></script><script src="globe.js"></script><script>
+/* Illustrative placements: fictional initials and graduation years, not actual Edmore admissions. */
+(() => {
+  const mount = document.querySelector('#admission-rate-explorer');
+  if (!mount) return;
+  const schools = {
+    college: [
+      ['University of California, Los Angeles', '加州大学洛杉矶分校', 'Los Angeles, CA'],
+      ['University of California, Berkeley', '加州大学伯克利分校', 'Berkeley, CA'],
+      ['Stanford University', '斯坦福大学', 'Stanford, CA'],
+      ['Cornell University', '康奈尔大学', 'Ithaca, NY'],
+      ['University of Southern California', '南加州大学', 'Los Angeles, CA'],
+      ['University of California, San Diego', '加州大学圣地亚哥分校', 'La Jolla, CA']
+    ],
+    school: [
+      ['Harvard-Westlake School', '哈佛西湖学校', 'Los Angeles, CA'],
+      ['Polytechnic School', '波利理工学校', 'Pasadena, CA'],
+      ['Flintridge Preparatory School', '弗林特里奇预备学校', 'La Cañada Flintridge, CA'],
+      ['The Webb Schools', '韦伯中学', 'Claremont, CA'],
+      ['Westridge School', '韦斯特里奇女校', 'Pasadena, CA'],
+      ['Phillips Academy Andover', '安多弗菲利普斯中学', 'Andover, MA']
+    ]
+  };
+  const tr = (en, zh) => document.documentElement.lang === 'zh' ? zh : en;
+  let kind = 'college';
+  let year = 'all';
+  // Entirely fictional records for layout review; never connected to booking data.
+  const mock = {
+    college: [['A. L.',2030],['J. C.',2030],['E. W.',2029],['S. H.',2030],['M. Z.',2029],['R. T.',2030]],
+    school: [['K. L.',2030],['A. C.',2030],['E. Z.',2029],['J. W.',2030],['S. Y.',2029],['M. H.',2030]]
+  };
+  const consultation = () => kind === 'college'
+    ? 'contact.html?interest=College%20admissions'
+    : 'contact.html?interest=Other&project=Private%20high%20school%20admissions';
+
+  const spotlights = {
+    college: {
+      image: 'admissions-ucla.jpg', en: 'UCLA', zh: '加州大学洛杉矶分校',
+      place: 'Royce Hall · Los Angeles, California', placeZh: '罗伊斯大厅 · 加州洛杉矶',
+      photo: 'NativeForeigner / Wikimedia Commons', license: 'CC BY-SA 3.0',
+      source: 'https://commons.wikimedia.org/wiki/File:Royce_Hall_edit.jpg',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+    },
+    school: {
+      image: 'admissions-andover.jpg', en: 'Phillips Academy Andover', zh: '安多弗菲利普斯中学',
+      place: 'Samuel Phillips Hall · Andover, Massachusetts', placeZh: '塞缪尔·菲利普斯大厅 · 马萨诸塞州安多弗',
+      photo: 'Daderot / Wikimedia Commons', license: 'CC0',
+      source: 'https://commons.wikimedia.org/wiki/File:Samuel_Phillips_Hall_-_Phillips_Academy_Andover_-_Andover,_Massachusetts_-_DSC05310.jpg',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+    }
+  };
+
+  function render() {
+    const selected = schools[kind].map((s,i)=>[...s,...mock[kind][i]]).filter(s=>year==='all'||s[4]===Number(year));
+    const campus = spotlights[kind];
+    mount.innerHTML = `<div class="wrap results-wrap">
+      <div class="results-heading">
+        <h2>${tr('Admissions results','升学录取成果')}</h2>
+        <a class="button results-cta" href="${consultation()}">${tr('Book an admissions consultation','预约升学咨询')}</a>
+      </div>
+      <div class="results-toolbar">
+        <div class="results-tabs" role="group" aria-label="${tr('Admissions category','录取类别')}">
+          <button type="button" data-kind="college" aria-pressed="${kind === 'college'}">${tr('College & university','大学录取')}</button>
+          <button type="button" data-kind="school" aria-pressed="${kind === 'school'}">${tr('Private high school','私立高中录取')}</button>
+        </div>
+        <label class="results-year"><span>${tr('Graduating class','毕业届别')}</span><select id="preview-year"><option value="all">${tr('All classes','全部届别')}</option><option value="2030">${tr('Class of 2030','2030 届')}</option><option value="2029">${tr('Class of 2029','2029 届')}</option></select></label>
+      </div>
+      <div class="results-editorial">
+        <figure class="results-campus">
+          <img class="results-campus-image" src="${campus.image}" alt="${tr(campus.place,campus.placeZh)}" width="960" height="640" loading="lazy">
+          <figcaption>
+            <span class="results-campus-location">${tr(campus.place,campus.placeZh)}</span>
+            <h3>${tr(campus.en,campus.zh)}</h3>
+            <p class="results-photo-credit"><a href="${campus.source}" target="_blank" rel="noopener noreferrer">${campus.photo}</a> · <a href="${campus.licenseUrl}" target="_blank" rel="noopener noreferrer">${campus.license}</a></p>
+          </figcaption>
+        </figure>
+        <div class="results-records">
+          <div class="results-records-heading">
+            <h3>${tr('Student placements','学生录取去向')}</h3>
+            <p class="placement-context"><span>${tr('Illustrative entries · Not actual admissions','示例录取记录 · 非实际录取')}</span></p>
+          </div>
+          <div class="results-table-heading" aria-hidden="true"><span>${tr('Admitted to','录取院校')}</span><span>${tr('Student','学生')}</span><span>${tr('Class of','毕业届别')}</span></div>
+          <div class="results-list" aria-live="polite">${selected.map(([name, cn, location, initials, classYear]) => `
+            <article class="result-entry">
+              <div class="result-school"><h4>${tr(name,cn)}</h4><p>${tr(location,name)}</p></div>
+              <span class="preview-student"><span class="results-sr-only">${tr('Fictional student','虚构学生')} </span>${initials}</span>
+              <span class="preview-year"><span class="results-sr-only">${tr('Class of','毕业届别')} </span>${classYear}${tr('',' 届')}</span>
+            </article>`).join('')}</div>
+        </div>
+      </div>
+      <div class="results-conversion"><div><h3>${tr('Where will your child go next?','下一站，从这里出发。')}</h3><p>${tr('Build a personalized school list and application plan with Edmore.','与 Edmore 顾问一起制定个性化选校与申请方案。')}</p></div><a class="button light" href="${consultation()}">${tr('Discuss your child’s goals','与升学顾问交流')}</a></div>
+    </div>`;
+    mount.querySelector('#preview-year').value=year;
+    mount.querySelector('#preview-year').addEventListener('change',e=>{year=e.target.value;render();mount.querySelector('#preview-year').focus();});
+    mount.querySelectorAll('[data-kind]').forEach(button => button.addEventListener('click', () => { kind = button.dataset.kind; year='all'; render(); mount.querySelector(`[data-kind="${kind}"]`).focus(); }));
+  }
+  render();
+  document.querySelector('#language')?.addEventListener('click', () => setTimeout(render,0));
+})();
+
+</script><script src="chat.js"></script></body></html>
